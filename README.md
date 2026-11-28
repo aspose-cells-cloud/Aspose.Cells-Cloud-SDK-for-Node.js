@@ -1,4 +1,3 @@
-```markdown
 ![](https://img.shields.io/badge/aspose.cells%20Cloud%20SDK-v26.11-green?style=for-the-badge&logo=nodedotjs)[![Product Page](https://img.shields.io/badge/Product-0288d1?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://products.aspose.cloud/cells/node/) [![Documentation](https://img.shields.io/badge/Documentation-388e3c?style=for-the-badge&logo=Hugo&logoColor=white)](https://docs.aspose.cloud/cells/) [![API Ref](https://img.shields.io/badge/Reference-f39c12?style=for-the-badge&logo=html5&logoColor=white)](https://reference.aspose.cloud/cells/) [![Examples](https://img.shields.io/badge/Examples-1565c0?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-node/tree/master/examples) [![Blog](https://img.shields.io/badge/Blog-d32f2f?style=for-the-badge&logo=WordPress&logoColor=white)](https://blog.aspose.cloud/categories/aspose.cells-cloud-product-family/) [![Support](https://img.shields.io/badge/Support-7b1fa2?style=for-the-badge&logo=Discourse&logoColor=white)](https://forum.aspose.cloud/c/cells/7) [![License](https://img.shields.io/github/license/aspose-cells-cloud/aspose-cells-cloud-go?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-node/blob/master/LICENSE)
 
 [Aspose.Cells Cloud SDK for Node.js](https://products.aspose.cloud/cells/node) is a cloud-native REST API that enables Node.js developers to **create**, **read**, **edit**, **convert**, and **repair** spreadsheet files—including **Excel** (**XLS**, **XLSX**, **XLSB**, **XLSM**), **OpenDocument Spreadsheet (ODS**), **CSV**, **TSV**, **JSON**, **HTML**, **PDF**, and **more—without requiring Microsoft Excel or Office to be installed**.
@@ -13,6 +12,8 @@ Built on the **Aspose.Cells Cloud Web API**, this MIT-licensed SDK supports adva
 
 It seamlessly integrates with **AWS**, **Microsoft Azure**, and **Google Cloud**, ensuring **high availability**, **scalability**, and **data integrity**. Ideal for serverless apps, microservices, and cloud automation workflows.
 
+**Starting with version v26.11.0, the Aspose.Cells Cloud SDK adopts a new model.**
+
 ## Quick Start Guide
 
 To get started with Aspose.Cells Cloud for Node.js, follow these steps:
@@ -22,22 +23,26 @@ To get started with Aspose.Cells Cloud for Node.js, follow these steps:
 3. You need to set your CellsCloudClientId and CellsCloudClientSecret in the environment variables.
 
 ```ts
-import { createReadStream } from "fs";
-import { CellsApi, PutConvertWorkbookRequest } from "asposecellscloud";
+import { converter, FilePathSink, FilePathSource } from "aspose-cells-cloud";
 
-const cellsApi = new CellsApi(
-  process.env.CellsCloudClientId!,
-  process.env.CellsCloudClientSecret!,
-);
+run(async () => {
+  const client new CellsCloudClient(
+    process.env.CellsCloudClientId,
+    process.env.CellsCloudClientSecret,
+    process.env.CellsCloudApiBaseUrl ,
+  );
+  const output = outputPath("EmployeeSalesSummary.pdf");
 
-const request = new PutConvertWorkbookRequest();
-request.format = "pdf";
-request.file = { "Book1.xlsx": createReadStream("Book1.xlsx") };
+  await converter.convert(
+    client,
+    new FilePathSource(dataPath("EmployeeSalesSummary.xlsx")),
+    new FilePathSink(output),
+    converter.FORMAT_PDF,
+    [converter.onePagePerSheet(true)],
+  );
 
-const result = await cellsApi.putConvertWorkbook(request);
-if (result.response.statusCode !== 200) {
-  throw new Error(`Conversion failed with status ${result.response.statusCode}`);
-}
+  console.log(`Converted EmployeeSalesSummary.xlsx to ${output}`);
+});
 ```
 
 ## TypeScript
@@ -111,36 +116,6 @@ npm run build
 | [EPUB](https://docs.fileformat.com/database/dbf/)                 | database file                                                                                                                                                                       |          | &radic;  |
 | [XHTML](https://docs.fileformat.com/web/xhtml/)                   | XHTML File Format                                                                                                                                                                   |          | &radic;  |
 
-## Architecture
-
-```mermaid
-graph TB
-
-    subgraph "Client Layer"
-        C1[Web Application]
-        C2[Mobile Application]
-        C3[Desktop Application]
-    end
-
-    subgraph "API Gateway Layer"
-        G1[Gateway Service]
-        G2[Authentication Services]
-        G3[Load Balancing]
-    end
-
-    subgraph "Cloud Microservices layer"
-        S1[User Application]
-        S2[Product Services]
-    end
-
-    C1 & C2 & C3 --> G1
-    G1 --> S1 & S2
-
-    style C1 fill:#e1f5fe
-    style G1 fill:#f3e5f5
-    style S1 fill:#e8f5e8
-```
-
 ## [Developer Reference](docs/DeveloperGuide.md#overview)
 
 ### Manipulate Excel and other spreadsheet files in the Cloud
@@ -158,14 +133,14 @@ graph TB
 
 ## Features and Enhancements in Version v26.10
 
-| **Summary**                                                                                                   | **Category** |
-| :------------------------------------------------------------------------------------------------------------ | :----------- |
+| **Summary**                                                                                                  | **Category** |
+| :----------------------------------------------------------------------------------------------------------- | :----------- |
 | Refactor SearchController.cs: replace 7 remote read endpoints with [HttpGet] and remove deprecated forwarder | Improvement  |
-| Fix typo in CalculateController.cs: correct route 'aggergate' to 'aggregate' | Bug          |
-| Fix operationName copy-paste errors in ManagementController.cs | Bug          |
-| Mark StatisticalController.cs as obsolete | Improvement  |
-| Security & Stability Fixes for Aspose.Cells Cloud API | Improvement  |
-| Add Exception Chain Support to CellsApiException and HttpWebException | New Feature  |
+| Fix typo in CalculateController.cs: correct route 'aggergate' to 'aggregate'                                 | Bug          |
+| Fix operationName copy-paste errors in ManagementController.cs                                               | Bug          |
+| Mark StatisticalController.cs as obsolete                                                                    | Improvement  |
+| Security & Stability Fixes for Aspose.Cells Cloud API                                                        | Improvement  |
+| Add Exception Chain Support to CellsApiException and HttpWebException                                        | New Feature  |
 
 ## Available SDKs
 
@@ -188,4 +163,3 @@ The Aspose.Cells Cloud SDK is available in multiple popular programming language
 [![Ruby](https://img.shields.io/badge/Ruby-CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-ruby) [![Ruby](https://img.shields.io/badge/Gem-aspose__cells__cloud-red?logo=ruby&style=for-the-badge)](https://rubygems.org/gems/aspose_cells_cloud)
 
 ## [Release history version](CHANGELOG.md)
-```

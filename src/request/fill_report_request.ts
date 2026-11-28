@@ -1,0 +1,114 @@
+// Generated from aspose.cells.cloud.specification.json - do not edit.
+import RequestOption from '../request-option.js';
+
+/**
+ * FillReportRequest - PUT /v4.0/cells/report/fill
+ */
+export interface FillReportRequestOptions {
+  /** Optional comma separated list of columns to select and order. */
+  columns?: string;
+  /** Output file name, optionally with ${Field} / {Field} placeholders. */
+  filename?: string;
+  /** The output format of the generated spreadsheet (default: xlsx). */
+  format?: string;
+  /** (Optional) The folder path where the workbook is stored. The default is null. */
+  outPath?: string;
+  /** Output file Storage Name. */
+  outStorageName?: string;
+  /** The password for opening spreadsheet file. */
+  password?: string;
+  /** Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. */
+  region?: string;
+  /** Extra query parameters appended to the request URL. */
+  extraQueryParameters?: Record<string, string>;
+}
+
+export default class FillReportRequest extends RequestOption {
+  data: any;
+  columns?: string;
+  filename?: string;
+  format?: string;
+  outPath?: string;
+  outStorageName?: string;
+  password?: string;
+  region?: string;
+
+  constructor(data: any, opts: FillReportRequestOptions = {}) {
+    super();
+    this.data = data;
+    this.columns = opts.columns;
+    this.filename = opts.filename;
+    this.format = opts.format;
+    this.outPath = opts.outPath;
+    this.outStorageName = opts.outStorageName;
+    this.password = opts.password;
+    this.region = opts.region;
+    if (opts.extraQueryParameters) {
+      this.addQueryParameters(opts.extraQueryParameters);
+    }
+  }
+
+  validate(): true {
+    const missing: string[] = [];
+    if (this.data === undefined || this.data === null || this.data === '') {
+      missing.push('data');
+    }
+    if (missing.length > 0) {
+      throw new Error('FillReportRequest: required parameter(s) missing: '
+        + missing.join(', '));
+    }
+    return true;
+  }
+
+  getMethod(): string {
+    return 'PUT';
+  }
+
+  getPath(): string {
+    let path = '/v4.0/cells/report/fill';
+    return path;
+  }
+
+  getQueryParameters(): Record<string, string> {
+    const query: Record<string, string> = {};
+    if (this.format !== undefined && this.format !== null && this.format !== '') {
+      query['format'] = String(this.format);
+    }
+    if (this.columns !== undefined && this.columns !== null && this.columns !== '') {
+      query['columns'] = String(this.columns);
+    }
+    if (this.filename !== undefined && this.filename !== null && this.filename !== '') {
+      query['filename'] = String(this.filename);
+    }
+    if (this.outPath !== undefined && this.outPath !== null && this.outPath !== '') {
+      query['outPath'] = String(this.outPath);
+    }
+    if (this.outStorageName !== undefined && this.outStorageName !== null && this.outStorageName !== '') {
+      query['outStorageName'] = String(this.outStorageName);
+    }
+    if (this.region !== undefined && this.region !== null && this.region !== '') {
+      query['region'] = String(this.region);
+    }
+    if (this.password !== undefined && this.password !== null && this.password !== '') {
+      query['password'] = String(this.password);
+    }
+    Object.assign(query, this.extraQueryParameters);
+    return query;
+  }
+
+  getHeaderParameters(): Record<string, string> {
+    return { 'Content-Type': 'multipart/form-data' };
+  }
+
+  getJsonBody(): unknown {
+    return null;
+  }
+
+  getMultipartForm(): Record<string, unknown> | null {
+    const form: Record<string, unknown> = {};
+    if (this.data !== undefined && this.data !== null) {
+      form['data'] = this.data;
+    }
+    return Object.keys(form).length > 0 ? form : null;
+  }
+}

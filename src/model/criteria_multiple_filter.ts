@@ -1,0 +1,25 @@
+// Generated from aspose.cells.cloud.specification.json - do not edit.
+import MultipleFilter, { MultipleFilterInit } from './multiple_filter.js';
+
+/**
+ * CriteriaMultipleFilter
+ *
+ * 1. Collaboration: Students will have the opportunity to work together on group projects and assignments. 2. Critical Thinking: Students will be encouraged to analyze, evaluate, and interpret information in a meaningful way. 3. Hands-on Learning: Students will participate in experiential activities to apply theoretical knowledge in practical settings. 4. Technology Integration: Students will utilize various digital tools and platforms to enhance their learning experience. 5. Communication Skills: Students will develop effective verbal and written communication skills through presentations and written assignments.
+ */
+export interface CriteriaMultipleFilterInit extends MultipleFilterInit {
+  /** A property named "Criteria" of type string, allowing both getting and setting its value. */
+  criteria?: string;
+}
+
+export default class CriteriaMultipleFilter extends MultipleFilter {
+  /** camelCase property -> spec PascalCase wire name (own properties). */
+  static attributeMap: Record<string, string> = {
+    criteria: 'Criteria',
+  };
+  declare criteria?: string;
+
+  constructor(init: CriteriaMultipleFilterInit = {}) {
+    super(init);
+    this.criteria = init.criteria;
+  }
+}

@@ -1,0 +1,127 @@
+// Generated from aspose.cells.cloud.specification.json - do not edit.
+import RequestOption from '../request-option.js';
+
+/**
+ * ConvertTextRequest - PUT /v4.0/cells/content/convert/text
+ */
+export interface ConvertTextRequestOptions {
+  /** (Optional) The folder path where the workbook is stored. The default is null. */
+  outPath?: string;
+  /** Output file Storage Name. */
+  outStorageName?: string;
+  /** The password for opening spreadsheet file. */
+  password?: string;
+  /** Specify the worksheet range of spreadsheet. */
+  range?: string;
+  /** Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. */
+  region?: string;
+  /** Indicates the source characters. */
+  sourceCharacters?: string;
+  /** Indicates the target characters. */
+  targetCharacters?: string;
+  /** Specify the worksheet of spreadsheet. */
+  worksheet?: string;
+  /** Extra query parameters appended to the request URL. */
+  extraQueryParameters?: Record<string, string>;
+}
+
+export default class ConvertTextRequest extends RequestOption {
+  convertTextType: string;
+  spreadsheet: any;
+  outPath?: string;
+  outStorageName?: string;
+  password?: string;
+  range?: string;
+  region?: string;
+  sourceCharacters?: string;
+  targetCharacters?: string;
+  worksheet?: string;
+
+  constructor(convertTextType: string, spreadsheet: any, opts: ConvertTextRequestOptions = {}) {
+    super();
+    this.convertTextType = convertTextType;
+    this.spreadsheet = spreadsheet;
+    this.outPath = opts.outPath;
+    this.outStorageName = opts.outStorageName;
+    this.password = opts.password;
+    this.range = opts.range;
+    this.region = opts.region;
+    this.sourceCharacters = opts.sourceCharacters;
+    this.targetCharacters = opts.targetCharacters;
+    this.worksheet = opts.worksheet;
+    if (opts.extraQueryParameters) {
+      this.addQueryParameters(opts.extraQueryParameters);
+    }
+  }
+
+  validate(): true {
+    const missing: string[] = [];
+    if (this.convertTextType === undefined || this.convertTextType === null) {
+      missing.push('convertTextType');
+    }
+    if (this.spreadsheet === undefined || this.spreadsheet === null || this.spreadsheet === '') {
+      missing.push('Spreadsheet');
+    }
+    if (missing.length > 0) {
+      throw new Error('ConvertTextRequest: required parameter(s) missing: '
+        + missing.join(', '));
+    }
+    return true;
+  }
+
+  getMethod(): string {
+    return 'PUT';
+  }
+
+  getPath(): string {
+    let path = '/v4.0/cells/content/convert/text';
+    return path;
+  }
+
+  getQueryParameters(): Record<string, string> {
+    const query: Record<string, string> = {};
+    query['convertTextType'] = String(this.convertTextType ?? '');
+    if (this.sourceCharacters !== undefined && this.sourceCharacters !== null && this.sourceCharacters !== '') {
+      query['sourceCharacters'] = String(this.sourceCharacters);
+    }
+    if (this.targetCharacters !== undefined && this.targetCharacters !== null && this.targetCharacters !== '') {
+      query['targetCharacters'] = String(this.targetCharacters);
+    }
+    if (this.worksheet !== undefined && this.worksheet !== null && this.worksheet !== '') {
+      query['worksheet'] = String(this.worksheet);
+    }
+    if (this.range !== undefined && this.range !== null && this.range !== '') {
+      query['range'] = String(this.range);
+    }
+    if (this.outPath !== undefined && this.outPath !== null && this.outPath !== '') {
+      query['outPath'] = String(this.outPath);
+    }
+    if (this.outStorageName !== undefined && this.outStorageName !== null && this.outStorageName !== '') {
+      query['outStorageName'] = String(this.outStorageName);
+    }
+    if (this.region !== undefined && this.region !== null && this.region !== '') {
+      query['region'] = String(this.region);
+    }
+    if (this.password !== undefined && this.password !== null && this.password !== '') {
+      query['password'] = String(this.password);
+    }
+    Object.assign(query, this.extraQueryParameters);
+    return query;
+  }
+
+  getHeaderParameters(): Record<string, string> {
+    return { 'Content-Type': 'multipart/form-data' };
+  }
+
+  getJsonBody(): unknown {
+    return null;
+  }
+
+  getMultipartForm(): Record<string, unknown> | null {
+    const form: Record<string, unknown> = {};
+    if (this.spreadsheet !== undefined && this.spreadsheet !== null) {
+      form['Spreadsheet'] = this.spreadsheet;
+    }
+    return Object.keys(form).length > 0 ? form : null;
+  }
+}

@@ -12,6 +12,13 @@ permissions:
 jobs:
   build:
     runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      # The examples read the same variables as the other Cells Cloud SDKs.
+      # The secrets are shared repository secrets (PRODUCTCLIENTID/SECRET).
+      CellsCloudClientId: ${{ secrets.PRODUCTCLIENTID }}
+      CellsCloudClientSecret: ${{ secrets.PRODUCTCLIENTSECRET }}
+      CellsCloudApiBaseUrl: https://api.aspose.cloud
 
     steps:
     - name: Checkout repository
@@ -21,9 +28,12 @@ jobs:
       uses: actions/setup-node@v4
       with:
         node-version: "20"
+        cache: npm
 
+    # npm install (not npm ci): the tracked lockfile can lag behind
+    # package.json, and a stale lock makes npm ci abort before examples run.
     - name: Install dependencies
-      run: npm ci --no-audit --no-fund
+      run: npm install --no-audit --no-fund
 
     - name: Build TypeScript SDK
       run: npm run build
@@ -34,4 +44,47 @@ jobs:
     - name: Smoke test compiled SDK
       shell: pwsh
       run: |
-        node -e "const sdk = require('./dist/api.js'); if (typeof sdk.CellsApi !== 'function') { console.error('CellsApi missing'); process.exit(1); } console.log('Compiled SDK loaded:', Object.keys(sdk).length, 'exports');"
+        node -e "import('./dist/index.js').then((sdk) => { if (typeof sdk.CellsCloudClient !== 'function') { console.error('CellsCloudClient missing'); process.exit(1); } console.log('Compiled SDK loaded:', Object.keys(sdk).length, 'exports'); })"
+
+    # The examples import the SDK as 'aspose-cells-cloud' (the documented
+    # package name), while package.json is published as 'asposecellscloud'.
+    # Link the checkout under the documented name so examples resolve against
+    # the freshly built dist/ from this working tree.
+    - name: Link SDK for examples
+      shell: pwsh
+      run: |
+        node -e "const fs = require('node:fs'); const path = require('node:path'); const link = path.join('node_modules', 'aspose-cells-cloud'); if (!fs.existsSync(link)) { fs.symlinkSync(process.cwd(), link, process.platform === 'win32' ? 'junction' : 'dir'); } console.log('Linked', link, '->', fs.realpathSync(link));"
+
+    - name: Run examples
+      shell: pwsh
+      working-directory: examples
+      run: |
+        $examples = @(
+          'Example_QuickStart.ts',
+          'Example_ConvertExcel.ts',
+          'Example_CloudStorageManagement.ts',
+          'Example_MergeExcelFiles.ts',
+          'Example_SplitExcelFiles.ts',
+          'Example_TextProcessing.ts',
+          'Example_Management.ts',
+          'Example_Protection.ts',
+          'Example_BatchProcessing.ts',
+          'Example_Reporting.ts'
+        )
+
+        $failed = @()
+        foreach ($example in $examples) {
+          Write-Host "`n--- $example ---" -ForegroundColor Cyan
+          npx tsx $example
+          if ($LASTEXITCODE -ne 0) {
+            Write-Host "FAILED: $example" -ForegroundColor Red
+            $failed += $example
+          }
+        }
+
+        if ($failed.Count -gt 0) {
+          Write-Error ("Examples failed: " + ($failed -join ', '))
+          exit 1
+        }
+
+        Write-Host "`nAll examples completed." -ForegroundColor Green

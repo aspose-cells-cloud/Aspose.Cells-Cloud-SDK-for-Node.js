@@ -2,11 +2,11 @@ name: Publish Package to npm
 
 on:
   release:
-    types: [published] 
+    types: [published]
   workflow_dispatch:
 
 permissions:
-  id-token: write      
+  id-token: write
   contents: read
 
 jobs:
@@ -19,12 +19,15 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '24'         
+          node-version: '24'
+
       - name: Upgrade npm for OIDC
         run: npm install -g npm@latest
 
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
+        env:
+          NPM_CONFIG_ALLOW_REMOTE: root
 
       - name: Build TypeScript SDK
         run: npm run build
@@ -33,4 +36,6 @@ jobs:
         run: npm pack --dry-run
 
       - name: Publish to npm
-        run: npm publish --access public
+        run: |
+          npm config set registry https://registry.npmjs.org
+          npm publish --access public

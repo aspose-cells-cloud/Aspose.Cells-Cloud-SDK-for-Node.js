@@ -1,5 +1,11 @@
 # Release History Version
 
+## Features and Enhancements in Version v26.11
+
+| **Summary**                                                                                                   | **Category** |
+| :------------------------------------------------------------------------------------------------------------ | :----------- |
+| TypeScript SDK packaging: build `src` to `dist`, ship `dist/api.d.ts`, and verify the package before publish. | Improvement  |
+
 ## Feature & Enhancements in Version v26.9
 
 | **Summary**                                                                                                   | **Category** |

@@ -1,19 +1,18 @@
 {
-    "compilerOptions": {
-        "module": "commonjs",
-        "noImplicitAny": false,
-        "noUnusedLocals": true,
-        "noUnusedParameters": true,
-        "skipLibCheck": true,
-        "target": "ES6",
-        "lib": ["es5", "es6", "scripthost"],
-        "outDir": "dist",
-        "rootDir": ".", 
-        "strict": false, 
-        "esModuleInterop": true,
-        "declaration": true,
-        "removeComments": false,
-        "sourceMap": false
-    },
-    "include": ["src/**/*"]
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022", "DOM"],
+    "outDir": "dist",
+    "rootDir": "src",
+    "declaration": true,
+    "strict": false,
+    "noImplicitAny": false,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts"]
 }

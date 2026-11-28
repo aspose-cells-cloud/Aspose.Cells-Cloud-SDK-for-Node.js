@@ -1,5 +1,5 @@
 ```markdown
-![](https://img.shields.io/badge/aspose.cells%20Cloud%20SDK-v26.10-green?style=for-the-badge&logo=nodedotjs)[![Product Page](https://img.shields.io/badge/Product-0288d1?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://products.aspose.cloud/cells/node/) [![Documentation](https://img.shields.io/badge/Documentation-388e3c?style=for-the-badge&logo=Hugo&logoColor=white)](https://docs.aspose.cloud/cells/) [![API Ref](https://img.shields.io/badge/Reference-f39c12?style=for-the-badge&logo=html5&logoColor=white)](https://reference.aspose.cloud/cells/) [![Examples](https://img.shields.io/badge/Examples-1565c0?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-node/tree/master/examples) [![Blog](https://img.shields.io/badge/Blog-d32f2f?style=for-the-badge&logo=WordPress&logoColor=white)](https://blog.aspose.cloud/categories/aspose.cells-cloud-product-family/) [![Support](https://img.shields.io/badge/Support-7b1fa2?style=for-the-badge&logo=Discourse&logoColor=white)](https://forum.aspose.cloud/c/cells/7) [![License](https://img.shields.io/github/license/aspose-cells-cloud/aspose-cells-cloud-go?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-node/blob/master/LICENSE)
+![](https://img.shields.io/badge/aspose.cells%20Cloud%20SDK-v26.11-green?style=for-the-badge&logo=nodedotjs)[![Product Page](https://img.shields.io/badge/Product-0288d1?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://products.aspose.cloud/cells/node/) [![Documentation](https://img.shields.io/badge/Documentation-388e3c?style=for-the-badge&logo=Hugo&logoColor=white)](https://docs.aspose.cloud/cells/) [![API Ref](https://img.shields.io/badge/Reference-f39c12?style=for-the-badge&logo=html5&logoColor=white)](https://reference.aspose.cloud/cells/) [![Examples](https://img.shields.io/badge/Examples-1565c0?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-node/tree/master/examples) [![Blog](https://img.shields.io/badge/Blog-d32f2f?style=for-the-badge&logo=WordPress&logoColor=white)](https://blog.aspose.cloud/categories/aspose.cells-cloud-product-family/) [![Support](https://img.shields.io/badge/Support-7b1fa2?style=for-the-badge&logo=Discourse&logoColor=white)](https://forum.aspose.cloud/c/cells/7) [![License](https://img.shields.io/github/license/aspose-cells-cloud/aspose-cells-cloud-go?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-node/blob/master/LICENSE)
 
 [Aspose.Cells Cloud SDK for Node.js](https://products.aspose.cloud/cells/node) is a cloud-native REST API that enables Node.js developers to **create**, **read**, **edit**, **convert**, and **repair** spreadsheet files—including **Excel** (**XLS**, **XLSX**, **XLSB**, **XLSM**), **OpenDocument Spreadsheet (ODS**), **CSV**, **TSV**, **JSON**, **HTML**, **PDF**, and **more—without requiring Microsoft Excel or Office to be installed**.
 
@@ -18,40 +18,51 @@ It seamlessly integrates with **AWS**, **Microsoft Azure**, and **Google Cloud**
 To get started with Aspose.Cells Cloud for Node.js, follow these steps:
 
 1. Create an account at [Aspose for Cloud](https://dashboard.aspose.cloud/#/apps) and obtain your application information.
-2. execute `npm install asposecellscloud --save` from the command line to install Aspose.Cells Cloud for Node.js via NPM.
+2. execute `npm install asposecellscloud --save` from the command line to install Aspose.Cells Cloud for Node.js and TypeScript via NPM.
 3. You need to set your CellsCloudClientId and CellsCloudClientSecret in the environment variables.
 
-```js
+```ts
+import { createReadStream } from "fs";
+import { CellsApi, PutConvertWorkbookRequest } from "asposecellscloud";
 
-  import { CellsApi, PutConvertWorkbookRequest, UploadFileRequest } from "asposecellscloud";
-var fs = require('fs');
-var path = require('path');
-var process = require('process');
-const _ = require('asposecellscloud');
+const cellsApi = new CellsApi(
+  process.env.CellsCloudClientId!,
+  process.env.CellsCloudClientSecret!,
+);
 
-const cellsApi = new CellsApi(process.env.CellsCloudClientId, process.env.CellsCloudClientSecret);
+const request = new PutConvertWorkbookRequest();
+request.format = "pdf";
+request.file = { "Book1.xlsx": createReadStream("Book1.xlsx") };
 
-var localPath = "TestData/CellsCloud/"
-var localName = "Book1.xlsx"
-
-describe('quicktest', function(){
-  it("should call quicktest successfully" , function(){
-
-      var format = "csv"
-
-      var mapFiles: { [key: string]: any } = {};
-
-      mapFiles[localName]= fs.createReadStream(localPath  +localName) ;
-
-      var request = new PutConvertWorkbookRequest();
-      request.file =  mapFiles;
-      request.format =  format;
-      var response  =  cellsApi.putConvertWorkbook(request);
-  });
-});
-
-
+const result = await cellsApi.putConvertWorkbook(request);
+if (result.response.statusCode !== 200) {
+  throw new Error(`Conversion failed with status ${result.response.statusCode}`);
+}
 ```
+
+## TypeScript
+
+The npm package is written in TypeScript and ships compiled JavaScript plus
+declaration files:
+
+```text
+dist/api.js        runtime (CommonJS)
+dist/api.d.ts      public TypeScript declarations
+```
+
+The `types` field in `package.json` points at `dist/api.d.ts`, so standard
+TypeScript projects get full IntelliSense and compile-time checks without an
+extra `@types` package. Consumers need their usual Node.js typings
+(`@types/node`).
+
+To build the package from source:
+
+```sh
+npm ci
+npm run build
+```
+
+`npm pack` / `npm publish` run the build automatically through `prepack`.
 
 ## Support file format
 

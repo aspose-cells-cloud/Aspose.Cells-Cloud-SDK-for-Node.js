@@ -27,7 +27,7 @@ jobs:
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
         env:
-          NPM_CONFIG_ALLOW_REMOTE: root
+          NPM_CONFIG_ALLOW_REMOTE: all
 
       - name: Build TypeScript SDK
         run: npm run build

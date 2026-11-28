@@ -15,9 +15,10 @@ jobs:
     timeout-minutes: 30
     env:
       # The examples read the same variables as the other Cells Cloud SDKs.
-      # The secrets are shared repository secrets (PRODUCTCLIENTID/SECRET).
-      CellsCloudClientId: ${{ secrets.PRODUCTCLIENTID }}
-      CellsCloudClientSecret: ${{ secrets.PRODUCTCLIENTSECRET }}
+      # PRODUCTCLIENTID/PRODUCTCLIENTSECRET match the sibling SDK workflows;
+      # the CELLSCLOUD* names are accepted as a fallback alias.
+      CellsCloudClientId: ${{ secrets.PRODUCTCLIENTID || secrets.CELLSCLOUDCLIENTID }}
+      CellsCloudClientSecret: ${{ secrets.PRODUCTCLIENTSECRET || secrets.CELLSCLOUDCLIENTSECRET }}
       CellsCloudApiBaseUrl: https://api.aspose.cloud
 
     steps:
@@ -55,7 +56,24 @@ jobs:
       run: |
         node -e "const fs = require('node:fs'); const path = require('node:path'); const link = path.join('node_modules', 'aspose-cells-cloud'); if (!fs.existsSync(link)) { fs.symlinkSync(process.cwd(), link, process.platform === 'win32' ? 'junction' : 'dir'); } console.log('Linked', link, '->', fs.realpathSync(link));"
 
+    # Repository secrets are not exposed to workflows triggered from forks,
+    # and a repository without PRODUCTCLIENTID/PRODUCTCLIENTSECRET would pass
+    # empty strings. Detect that up front instead of failing every example.
+    - name: Check Cells Cloud credentials
+      id: credentials
+      shell: pwsh
+      run: |
+        $hasId = -not [string]::IsNullOrWhiteSpace($env:CellsCloudClientId)
+        $hasSecret = -not [string]::IsNullOrWhiteSpace($env:CellsCloudClientSecret)
+        if ($hasId -and $hasSecret) {
+          "available=true" >> $env:GITHUB_OUTPUT
+        } else {
+          Write-Host "::warning title=Examples skipped::CellsCloudClientId/CellsCloudClientSecret are empty. Add the PRODUCTCLIENTID and PRODUCTCLIENTSECRET repository secrets to run the examples (fork PRs cannot read repository secrets)."
+          "available=false" >> $env:GITHUB_OUTPUT
+        }
+
     - name: Run examples
+      if: steps.credentials.outputs.available == 'true'
       shell: pwsh
       working-directory: examples
       run: |

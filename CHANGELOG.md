@@ -1,82 +1,96 @@
 # Release History Version
 
-## Features and Enhancements in Version v26.11
+## Feature & Enhancements in Version v26.10.0
 
-| **Summary**                                                                                                   | **Category** |
-| :------------------------------------------------------------------------------------------------------------ | :----------- |
-| TypeScript SDK packaging: build `src` to `dist`, ship `dist/api.d.ts`, and verify the package before publish. | Improvement  |
+| **Summary**                                                                                                  | **Category** |
+| :----------------------------------------------------------------------------------------------------------- | :----------- |
+| Refactor SearchController.cs: replace 7 remote read endpoints with [HttpGet] and remove deprecated forwarder | Improvement  |
+| Fix typo in CalculateController.cs: correct route 'aggergate' to 'aggregate'                                 | Bug          |
+| Fix operationName copy-paste errors in ManagementController.cs                                               | Bug          |
+| Mark StatisticalController.cs as obsolete                                                                    | Improvement  |
+| Security & Stability Fixes for Aspose.Cells Cloud API                                                        | Improvement  |
+| Add Exception Chain Support to CellsApiException and HttpWebException                                        | New Feature  |
 
-## Feature & Enhancements in Version v26.9
+## Feature & Enhancements in Version v26.9.0
 
-| **Summary**                                                                                                   | **Category** |
-| :------------------------------------------------------------------------------------------------------------ | :----------- |
-| Enhancement CheckCloudServiceHealth: Add Aspose.Cells Cloud information description.                         | Improvement  |
-| Fix code-gen/swagger specification for Aspose.Cells Cloud.                                                   | Bug          |
+| **Summary**                                                                          | **Category** |
+| :----------------------------------------------------------------------------------- | :----------- |
+| Enhancement CheckCloudServiceHealth: Add Aspose.Cells Cloud information description. | Improvement  |
+| Fix code-gen/swagger specification for Aspose.Cells Cloud.                           | Bug          |
 
-## Features and Enhancements in Version v26.8
+## Feature & Enhancements in Version v26.8.0
 
-| **Summary**                                   | **Category** |
-| :-------------------------------------------- | :----------- |
-| Enchent smart template feature.               | Improvement  |
-| A new AI data analysis API has been added.    | New Feature  |
+| **Summary**                                | **Category** |
+| :----------------------------------------- | :----------- |
+| Enchent smart template feature.            | Improvement  |
+| A new AI data analysis API has been added. | New Feature  |
 
-## Features and Enhancements in Version v26.7
+## Feature & Enhancements in Version v26.7.0
 
-| **Summary**                                                                                                   | **Category** |
-| :------------------------------------------------------------------------------------------------------------ | :----------- |
-| Fix AutoFitsCanAutoFitsAttribute value data type. | Bug |
-| Support for the calculation formula in Aspose.Cells Cloud 4.0 Web APIs. | New Feature |
-| Support for the smart template in Aspose.Cells Cloud 4.0 Web APIs. | New Feature |
-| Fix calc error about MathCalculate Web API. | Bug |
+Full list of issues covering all changes in this release:
 
-## Features and Enhancements in Version v26.6
+| **Summary**                                                             | **Category** |
+| :---------------------------------------------------------------------- | :----------- |
+| Fix AutoFitsCanAutoFitsAttribute value data type.                       | Bug          |
+| Support for the calculation formula in Aspose.Cells Cloud 4.0 Web APIs. | New Feature  |
+| Support for the smart template in Aspose.Cells Cloud 4.0 Web APIs.      | New Feature  |
+| Fix calc error about MathCalculate Web API.                             | Bug          |
 
-| **Summary**                                                                                                   | **Category** |
-| :------------------------------------------------------------------------------------------------------------ | :----------- |
-| New Web API: Enable AI-Powered Data Analysis. | New Feature |
-| Add Auto-fit function to the format conversion feature. | Improvement |
-| AI development API summary | New Feature |
-| Fix the bug about Object reference not set to an instance of an object. | Bug |
+## Feature & Enhancements in Version v26.6.0
 
-## Features and Enhancements in Version v26.5.0
+Full list of issues covering all changes in this release:
 
-| **Summary**                                                                                                   | **Category** |
-| :------------------------------------------------------------------------------------------------------------ | :----------- |
-| New Web API:  Get the spreadsheet structure. | Task  |
+| **Summary**                                                             | **Category** |
+| :---------------------------------------------------------------------- | :----------- |
+| New Web API: Enable AI-Powered Data Analysis.                           | New Feature  |
+| Add Auto-fit function to the format conversion feature.                 | Improvement  |
+| AI development API summary                                              | New Feature  |
+| Fix the bug about Object reference not set to an instance of an object. | Bug          |
+
+## Feature & Enhancements in Version v26.5.0
+
+Full list of issues covering all changes in this release:
+
+| **Summary**                                                 | **Category** |
+| :---------------------------------------------------------- | :----------- |
+| New Web API: Get the spreadsheet structure.                 | Task         |
 | Enhance the return file token for the upload file function. | Improvement  |
-| New MCP Tool: Download file based on file token. | New Feature  |
-| Enhance MCP Tools: Save file as with file token | Improvement  |
-| Enhance Get Workbook endpoint functionality. | Improvement  |
-| Support trim content in remote storage | New Feature  |
-| Support to case word in remote spreadsheet | New Feature  |
-| Support to remove characters in remote spreadsheet | New Feature  |
-| Support to add text in remote spreadsheet. | New Feature  |
-| Support to convert text in remote spreadsheet. | New Feature  |
-| [Forum] Test topic-2026-0402 | Bug  |
+| New MCP Tool: Download file based on file token.            | New Feature  |
+| Enhance MCP Tools: Save file as with file token             | Improvement  |
+| Enhance Get Workbook endpoint functionality.                | Improvement  |
+| Support trim content in remote storage                      | New Feature  |
+| Support to case word in remote spreadsheet                  | New Feature  |
+| Support to remove characters in remote spreadsheet          | New Feature  |
+| Support to add text in remote spreadsheet.                  | New Feature  |
+| Support to convert text in remote spreadsheet.              | New Feature  |
+| [Forum] Test topic-2026-0402                                | Bug          |
 
-## Features and Enhancements in Version v26.4.0
+## Feature & Enhancements in Version v26.4.0
 
-| **Summary**                                                                                                   | **Category** |
-| :------------------------------------------------------------------------------------------------------------ | :----------- |
-| Implement the data transpose Web API on Aspose Cells Cloud.                                                   | New Feature  |
-| Implement the data unpivot Web API on Aspose Cells Cloud.                                                     | New Feature  |
+Full list of issues covering all changes in this release:
 
-## Feature & Enhancements in Version v26.3
+| **Summary**                                                 | **Category** |
+| :---------------------------------------------------------- | :----------- |
+| Implement the data transpose Web API on Aspose Cells Cloud. | New Feature  |
+| Implement the data unpivot Web API on Aspose Cells Cloud.   | New Feature  |
+
+## Feature & Enhancements in Version v26.3.1
 
 Full list of issues covering all changes in this release:
 
 | **Summary**                                                    | **Category** |
 | :------------------------------------------------------------- | :----------- |
-| Enhancing the DecomposeUserTask API of Aspose Cells Cloud.     | New Feature  |
+| Enhancing the DecomposeUserTask API of Aspose Cells Cloud.     | Task         |
 | Optimize the APIs related to document splitting                | Improvement  |
 | Support the accept all revisions feature for share Excel file. | New Feature  |
 
-## Feature & Enhancements in Version v26.2
+## Feature & Enhancements in Version v26.2.0
 
 Full list of issues covering all changes in this release:
 
 | **Summary**                                                                                                   | **Category** |
 | :------------------------------------------------------------------------------------------------------------ | :----------- |
+| Aspose.Cells Cloud python plugin for marker.                                                                  | New Feature  |
 | Support converting Worksheet to JSON format file                                                              | New Feature  |
 | Support converting Worksheet to CSV format file                                                               | New Feature  |
 | Support getting worksheets with the spreadsheet                                                               | New Feature  |
@@ -100,13 +114,13 @@ Full list of issues covering all changes in this release:
 | Support to flip data in worksheet.                                                       | New Feature  |
 | Fix object reference not set to an instance of an object.                                | Bug          |
 
-## Feature & Enhancements in Version v25.12
+## Feature & Enhancements in Version 25.12
 
-| **ID**                              | **Summary** | **Category** |
-| :---------------------------------- | :---------- | :----------- |
-| Support split table of spreadsheet. | New Feature |
+| **Summary**                         | **Category** |
+| :---------------------------------- | :----------- |
+| Support split table of spreadsheet. | New Feature  |
 
-## Feature & Enhancements in Version v25.11
+## Feature & Enhancements in Version 25.11
 
 | **Summary**                                                                            | **Category** |
 | :------------------------------------------------------------------------------------- | :----------- |
@@ -142,7 +156,9 @@ Full list of issues covering all changes in this release:
 | Support trim worksheet range content in Cells Cloud 4.0. | Improvement  |
 | Fix few issues about spelling error.                     | Bug          |
 
-## Feature & Enhancements in Version v25.8
+## Feature & Enhancements in Version 25.8
+
+Full list of issues covering all changes in this release:
 
 | **Summary**                                                                               | **Category** |
 | :---------------------------------------------------------------------------------------- | :----------- |
@@ -168,6 +184,7 @@ Full list of issues covering all changes in this release:
 
 | **Summary**                                                                                                                                          | **Category** |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------- | :----------- |
+| Optimize the upload file API                                                                                                                         | Improvement  |
 | Support delete blank rows, columns, and worksheets.                                                                                                  | New Feature  |
 | Optimize search context for remote spreadsheet features by splitting them into independent APIs, each dedicated to a specific operational area.      | New Feature  |
 | Optimize search broken links for remote spreadsheet features by splitting them into independent APIs, each dedicated to a specific operational area. | New Feature  |

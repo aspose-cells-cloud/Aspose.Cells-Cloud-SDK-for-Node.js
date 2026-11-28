@@ -26,10 +26,10 @@ To get started with Aspose.Cells Cloud for Node.js, follow these steps:
 import { converter, FilePathSink, FilePathSource } from "aspose-cells-cloud";
 
 run(async () => {
-  const client new CellsCloudClient(
+  const client = new CellsCloudClient(
     process.env.CellsCloudClientId,
     process.env.CellsCloudClientSecret,
-    process.env.CellsCloudApiBaseUrl ,
+    process.env.CellsCloudApiBaseUrl,
   );
   const output = outputPath("EmployeeSalesSummary.pdf");
 
@@ -131,16 +131,17 @@ npm run build
 - Import/Export: Facilitates importing data from various sources into spreadsheets and exporting spreadsheet data to other formats.
 - Security Management: Offers a range of security features like data encryption, access control, and permission management to safeguard the security and integrity of spreadsheet data.
 
-## Features and Enhancements in Version v26.10
+## Feature & Enhancements in Version v26.11.0
 
-| **Summary**                                                                                                  | **Category** |
-| :----------------------------------------------------------------------------------------------------------- | :----------- |
-| Refactor SearchController.cs: replace 7 remote read endpoints with [HttpGet] and remove deprecated forwarder | Improvement  |
-| Fix typo in CalculateController.cs: correct route 'aggergate' to 'aggregate'                                 | Bug          |
-| Fix operationName copy-paste errors in ManagementController.cs                                               | Bug          |
-| Mark StatisticalController.cs as obsolete                                                                    | Improvement  |
-| Security & Stability Fixes for Aspose.Cells Cloud API                                                        | Improvement  |
-| Add Exception Chain Support to CellsApiException and HttpWebException                                        | New Feature  |
+| **ID**           | **Summary**                                                                  | **Category** |
+| :--------------- | :--------------------------------------------------------------------------- | :----------- |
+| CELLSCLOUD-14291 | Single-property delete returns 200 and removes nothing                       | Bug          |
+| CELLSCLOUD-14292 | htmlstring has no request body in the spec                                   | Bug          |
+| CELLSCLOUD-14293 | Secondary-axis routes answer 200 but the value read back is not the one sent | Bug          |
+| CELLSCLOUD-14294 | A string auto-filter is saved as the literal text Aspose.Cells.FilterValue   | Bug          |
+| CELLSCLOUD-14307 | Support converting worksheet page                                            | New Feature  |
+| CELLSCLOUD-14326 | Improve SmartMarkerTemplate API in Aspose.Cells Cloud                        | Improvement  |
+| CELLSCLOUD-14327 | Add new feature: support generate report                                     | New Feature  |
 
 ## Available SDKs
 

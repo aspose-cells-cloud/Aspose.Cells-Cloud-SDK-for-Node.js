@@ -5,10 +5,6 @@
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/aspose-cells-cloud/Aspose.Cells-Cloud-SDK-for-Node.js.git"
-  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -34,19 +30,49 @@
   },
   "keywords": [
     "aspose",
+    "aspose-cells",
+    "aspose-cells-cloud",
     "cells",
     "cloud",
     "sdk",
     "excel",
-    "typescript"
+    "spreadsheet",
+    "xlsx",
+    "csv",
+    "json",
+    "ods",
+    "html",
+    "pdf",
+    "image",
+    "convert",
+    "export",
+    "merge",
+    "split",
+    "formula",
+    "pivot-table",
+    "rest",
+    "api",
+    "typescript",
+    "nodejs"
   ],
   "engines": {
     "node": ">=18.0.0"
   },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aspose-cells-cloud/Aspose.Cells-Cloud-SDK-for-Node.js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aspose-cells-cloud/Aspose.Cells-Cloud-SDK-for-Node.js/issues"
+  },
+  "homepage": "https://github.com/aspose-cells-cloud/Aspose.Cells-Cloud-SDK-for-Node.js#readme",
+  "publishConfig": {
+    "access": "public"
+  },
   "devDependencies": {
-    "@types/node": "^20.0.0",
+    "@types/node": "^20.19.43",
     "tsx": "^4.19.2",
     "typescript": "^5.9.3"
-  },
-  "dependencies": {}
+  }
 }

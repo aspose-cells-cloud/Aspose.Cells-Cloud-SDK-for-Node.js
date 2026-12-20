@@ -3,6 +3,8 @@ import HtmlSaveOptions, { HtmlSaveOptionsInit } from './html_save_options.js';
 
 /**
  * EbookSaveOptions
+ *
+ * Represents options of saving an ebook file (e.g. EPUB, MOBI). Inherits HTML export options to generate the ebook content.
  */
 export interface EbookSaveOptionsInit extends HtmlSaveOptionsInit {
   saveFormat?: string;

@@ -4,6 +4,8 @@ import type SaveOptions from './save_options.js';
 
 /**
  * SaveOptionsData
+ *
+ * Represents the data for a save operation, including the save options, target filename, and storage.
  */
 export interface SaveOptionsDataInit {
   saveOptions?: SaveOptions;

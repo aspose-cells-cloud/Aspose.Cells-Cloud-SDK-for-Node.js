@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * RemoveCharactersByPosition
+ *
+ * Specifies which characters to remove based on their position within the text.
  */
 export interface RemoveCharactersByPositionInit {
   theFirstNCharacters?: number;

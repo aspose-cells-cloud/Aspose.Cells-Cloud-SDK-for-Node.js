@@ -4,6 +4,8 @@ import type CellArea from './cell_area.js';
 
 /**
  * XmlSaveOptions
+ *
+ * Represents the options of saving an XML file.
  */
 export interface XmlSaveOptionsInit extends SaveOptionsInit {
   sheetIndexes?: Array<number>;

@@ -4,6 +4,8 @@ import type CellsCloudFileInfo from './cells_cloud_file_info.js';
 
 /**
  * CellsCloudFileInfoResponse
+ *
+ * Represents the CellsCloudFileInfo Response.
  */
 export interface CellsCloudFileInfoResponseInit extends CellsCloudResponseInit {
   fileInfo?: CellsCloudFileInfo;

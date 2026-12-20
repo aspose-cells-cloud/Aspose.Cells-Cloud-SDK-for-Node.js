@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * PdfSecurityOptions
+ *
+ * Options for encrypting and access permissions for a PDF document. PDF/A does not allow security setting.
  */
 export interface PdfSecurityOptionsInit {
   annotationsPermission?: boolean;

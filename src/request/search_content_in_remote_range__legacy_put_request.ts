@@ -5,7 +5,9 @@ import RequestOption from '../request-option.js';
  * SearchContentInRemoteRange_LegacyPutRequest - PUT /v4.0/cells/{name}/worksheets/{worksheet}/ranges/{cellArea}/search/content
  */
 export interface SearchContentInRemoteRange_LegacyPutRequestOptions {
+  /** The folder path where the workbook is stored. */
   folder?: string;
+  /** Ignore the text case of the search. Default is true. */
   ignoringCase?: boolean;
   /** The password for opening spreadsheet file. */
   password?: string;

@@ -3,6 +3,8 @@
 /**
  * DelimitersType
  *
+ * Specifies the delimiter character used to split text.
+ *
  * String enumeration. The specification declares no members for this
  * type, so it is represented by a frozen object; values accepted by the
  * service are plain strings.

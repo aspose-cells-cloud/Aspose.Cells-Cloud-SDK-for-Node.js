@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * TxtSaveOptions
+ *
+ * Represents the options of saving .txt file.
  */
 export interface TxtSaveOptionsInit extends SaveOptionsInit {
   quoteType?: string;

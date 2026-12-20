@@ -5,7 +5,9 @@ import RequestOption from '../request-option.js';
  * ObjectExistsRequest - GET /v4.0/cells/storage/exist/{path}
  */
 export interface ObjectExistsRequestOptions {
+  /** Storage name */
   storageName?: string;
+  /** File version ID */
   versionId?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

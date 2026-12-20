@@ -4,6 +4,8 @@ import type CellsCloudPublicKey from './cells_cloud_public_key.js';
 
 /**
  * CellsCloudPublicKeyResponse
+ *
+ * Represents the response containing the CellsCloud public key used for encryption operations.
  */
 export interface CellsCloudPublicKeyResponseInit extends CellsCloudResponseInit {
   cellsCloudPublicKey?: CellsCloudPublicKey;

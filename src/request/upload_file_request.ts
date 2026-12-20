@@ -5,6 +5,7 @@ import RequestOption from '../request-option.js';
  * UploadFileRequest - PUT /v4.0/cells/storage/file/{path}
  */
 export interface UploadFileRequestOptions {
+  /** Storage name */
   storageName?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

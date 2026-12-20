@@ -4,6 +4,8 @@ import type ImageOrPrintOptions from './image_or_print_options.js';
 
 /**
  * HtmlSaveOptions
+ *
+ * Represents options of saving .html file.
  */
 export interface HtmlSaveOptionsInit extends SaveOptionsInit {
   exportPageHeaders?: boolean;

@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * XlsbSaveOptions
+ *
+ * Represents the options of saving .xlsb file.
  */
 export interface XlsbSaveOptionsInit extends SaveOptionsInit {
   exportAllColumnIndexes?: boolean;

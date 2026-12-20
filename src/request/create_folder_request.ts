@@ -5,6 +5,7 @@ import RequestOption from '../request-option.js';
  * CreateFolderRequest - PUT /v4.0/cells/storage/folder/{path}
  */
 export interface CreateFolderRequestOptions {
+  /** Storage name */
   storageName?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

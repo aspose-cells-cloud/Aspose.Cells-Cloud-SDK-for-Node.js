@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * DifSaveOptions
+ *
+ * Represents the options of saving dif file.
  */
 export interface DifSaveOptionsInit extends SaveOptionsInit {
 }

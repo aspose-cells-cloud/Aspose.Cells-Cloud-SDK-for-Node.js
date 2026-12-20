@@ -4,6 +4,8 @@ import ModelBase from '../model-base.js';
 /**
  * ObjectExistsExtensions
  *
+ * File information extensions.
+ *
  * Abstract base class - subclassed by the models that declare it as
  * their ParentName; not meant to be instantiated directly.
  */

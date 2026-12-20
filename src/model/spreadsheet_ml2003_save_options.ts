@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * SpreadsheetML2003SaveOptions
+ *
+ * Represents the options of saving .xml file.
  */
 export interface SpreadsheetML2003SaveOptionsInit extends SaveOptionsInit {
   exportColumnIndexOfCell?: boolean;

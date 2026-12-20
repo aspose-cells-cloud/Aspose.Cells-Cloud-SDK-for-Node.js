@@ -5,6 +5,7 @@ import RequestOption from '../request-option.js';
  * GetFileVersionsRequest - GET /v4.0/cells/storage/version/{path}
  */
 export interface GetFileVersionsRequestOptions {
+  /** Storage name */
   storageName?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

@@ -3,6 +3,8 @@ import StorageFile, { StorageFileInit } from './storage_file.js';
 
 /**
  * GoogleDriveStorageFile
+ *
+ * Google Drive file or folder information
  */
 export interface GoogleDriveStorageFileInit extends StorageFileInit {
   mimeType?: string;

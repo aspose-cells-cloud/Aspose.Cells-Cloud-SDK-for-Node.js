@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * SvgSaveOptions
+ *
+ * Represents the options of saving .svg file.
  */
 export interface SvgSaveOptionsInit extends SaveOptionsInit {
   sheetIndex?: number;

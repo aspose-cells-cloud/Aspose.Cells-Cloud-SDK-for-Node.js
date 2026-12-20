@@ -5,7 +5,9 @@ import RequestOption from '../request-option.js';
  * MoveFolderRequest - PUT /v4.0/cells/storage/folder/move/{srcPath}
  */
 export interface MoveFolderRequestOptions {
+  /** Destination storage name */
   destStorageName?: string;
+  /** Source storage name */
   srcStorageName?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

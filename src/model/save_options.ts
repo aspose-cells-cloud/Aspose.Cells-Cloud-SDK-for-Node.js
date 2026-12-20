@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * SaveOptions
+ *
+ * Represents all save options
  */
 export interface SaveOptionsInit {
   saveFormat?: string;

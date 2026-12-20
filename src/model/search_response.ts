@@ -4,6 +4,8 @@ import type TextItem from './text_item.js';
 
 /**
  * SearchResponse
+ *
+ * Represents the response containing the results of a text search operation across a workbook.
  */
 export interface SearchResponseInit extends CellsCloudResponseInit {
   textItems?: Array<TextItem>;

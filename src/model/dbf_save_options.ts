@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * DbfSaveOptions
+ *
+ * Represents the options of saving dbf file.
  */
 export interface DbfSaveOptionsInit extends SaveOptionsInit {
   exportAsString?: boolean;

@@ -3,6 +3,8 @@ import PaginatedSaveOptions, { PaginatedSaveOptionsInit } from './paginated_save
 
 /**
  * DocxSaveOptions
+ *
+ * Represents options of saving .docx file.
  */
 export interface DocxSaveOptionsInit extends PaginatedSaveOptionsInit {
   saveFormat?: string;

@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * TextItem
+ *
+ * Represents a text item found during a text search operation, including its location and content.
  */
 export interface TextItemInit {
   filename?: string;

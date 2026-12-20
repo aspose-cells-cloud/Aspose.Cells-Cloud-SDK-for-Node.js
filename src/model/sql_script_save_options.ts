@@ -4,6 +4,8 @@ import type CellArea from './cell_area.js';
 
 /**
  * SqlScriptSaveOptions
+ *
+ * Represents the options of saving .sql file.
  */
 export interface SqlScriptSaveOptionsInit extends SaveOptionsInit {
   checkIfTableExists?: boolean;

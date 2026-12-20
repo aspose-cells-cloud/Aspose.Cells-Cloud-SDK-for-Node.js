@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * Range
+ *
+ * Encapsulates the object that represents a range of cells within a spreadsheet.
  */
 export interface RangeInit {
   columnCount?: number;

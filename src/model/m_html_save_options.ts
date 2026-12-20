@@ -4,6 +4,8 @@ import type ImageOrPrintOptions from './image_or_print_options.js';
 
 /**
  * MHtmlSaveOptions
+ *
+ * Represents options of saving .mhtml file.
  */
 export interface MHtmlSaveOptionsInit extends SaveOptionsInit {
   exportPageHeaders?: boolean;

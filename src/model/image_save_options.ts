@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * ImageSaveOptions
+ *
+ * Represents options of saving image file.
  */
 export interface ImageSaveOptionsInit extends SaveOptionsInit {
   chartImageType?: string;

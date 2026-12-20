@@ -5,7 +5,9 @@ import RequestOption from '../request-option.js';
  * DeleteFileRequest - DELETE /v4.0/cells/storage/file/{path}
  */
 export interface DeleteFileRequestOptions {
+  /** Storage name */
   storageName?: string;
+  /** File version ID to delete */
   versionId?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

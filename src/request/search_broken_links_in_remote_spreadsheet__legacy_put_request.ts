@@ -5,7 +5,9 @@ import RequestOption from '../request-option.js';
  * SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequest - PUT /v4.0/cells/{name}/search/broken-links
  */
 export interface SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequestOptions {
+  /** Specify the cell area for the lookup */
   cellArea?: string;
+  /** The folder path where the workbook is stored. */
   folder?: string;
   /** The password for opening spreadsheet file. */
   password?: string;
@@ -13,6 +15,7 @@ export interface SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequestOptions {
   region?: string;
   /** (Optional) The name of the storage if using custom cloud storage. Use default storage if omitted. */
   storageName?: string;
+  /** Specify the worksheet for the lookup. */
   worksheet?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

@@ -5,7 +5,9 @@ import RequestOption from '../request-option.js';
  * DownloadFileRequest - GET /v4.0/cells/storage/file/{path}
  */
 export interface DownloadFileRequestOptions {
+  /** Storage name */
   storageName?: string;
+  /** File version ID to download */
   versionId?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

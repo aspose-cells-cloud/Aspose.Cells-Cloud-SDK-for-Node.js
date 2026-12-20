@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * AggregateResultByColor
+ *
+ * Represents the result of an aggregate operation grouped by cell background or font color.
  */
 export interface AggregateResultByColorInit {
   aggregateOperation?: string;

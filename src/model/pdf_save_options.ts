@@ -5,6 +5,8 @@ import type RenderingWatermark from './rendering_watermark.js';
 
 /**
  * PdfSaveOptions
+ *
+ * Represents options of saving pdf file.
  */
 export interface PdfSaveOptionsInit extends SaveOptionsInit {
   displayDocTitle?: boolean;

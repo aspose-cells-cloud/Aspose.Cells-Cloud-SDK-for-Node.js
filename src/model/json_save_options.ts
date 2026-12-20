@@ -4,6 +4,8 @@ import type CellArea from './cell_area.js';
 
 /**
  * JsonSaveOptions
+ *
+ * Represents options of saving .json file.
  */
 export interface JsonSaveOptionsInit extends SaveOptionsInit {
   exportArea?: CellArea;

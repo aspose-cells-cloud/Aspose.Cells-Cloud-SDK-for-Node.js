@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * PclSaveOptions
+ *
+ * Represents the options of saving a PCL (Printer Command Language) file.
  */
 export interface PclSaveOptionsInit extends SaveOptionsInit {
   fontFullName?: string;

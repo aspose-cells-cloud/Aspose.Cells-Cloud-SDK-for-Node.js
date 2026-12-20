@@ -4,6 +4,8 @@ import type AggregateResultByColor from './aggregate_result_by_color.js';
 
 /**
  * AggregateResultByColorResponse
+ *
+ * Represents the response containing aggregate results grouped and summarized by cell color.
  */
 export interface AggregateResultByColorResponseInit extends CellsCloudResponseInit {
   aggregateResults?: Array<AggregateResultByColor>;

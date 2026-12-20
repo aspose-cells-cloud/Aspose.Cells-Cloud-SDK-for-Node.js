@@ -4,6 +4,8 @@ import type SaveResult from './save_result.js';
 
 /**
  * SaveResponse
+ *
+ * Represents the Save Response.
  */
 export interface SaveResponseInit extends CellsCloudResponseInit {
   saveResult?: SaveResult;

@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * SpreadsheetTemplate
+ *
+ * Provides predefined spreadsheet template file names for common use cases.
  */
 export interface SpreadsheetTemplateInit {
 }

@@ -5,6 +5,7 @@ import RequestOption from '../request-option.js';
  * GetDiscUsageRequest - GET /v4.0/cells/storage/disc
  */
 export interface GetDiscUsageRequestOptions {
+  /** Storage name */
   storageName?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

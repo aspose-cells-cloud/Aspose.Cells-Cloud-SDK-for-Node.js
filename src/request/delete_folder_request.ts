@@ -5,7 +5,9 @@ import RequestOption from '../request-option.js';
  * DeleteFolderRequest - DELETE /v4.0/cells/storage/folder/{path}
  */
 export interface DeleteFolderRequestOptions {
+  /** Enable to delete folders, subfolders and files */
   recursive?: boolean;
+  /** Storage name */
   storageName?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

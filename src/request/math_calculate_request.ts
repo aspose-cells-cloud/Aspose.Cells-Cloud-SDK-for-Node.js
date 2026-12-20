@@ -7,9 +7,11 @@ import RequestOption from '../request-option.js';
 export interface MathCalculateRequestOptions {
   /** The password for opening spreadsheet file. */
   password?: string;
+  /** Specified range. */
   range?: string;
   /** Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. */
   region?: string;
+  /** Specified worksheet. */
   worksheet?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

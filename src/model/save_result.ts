@@ -4,6 +4,8 @@ import type CellsCloudFileInfo from './cells_cloud_file_info.js';
 
 /**
  * SaveResult
+ *
+ * Represents save result.
  */
 export interface SaveResultInit {
   documents?: Array<CellsCloudFileInfo>;

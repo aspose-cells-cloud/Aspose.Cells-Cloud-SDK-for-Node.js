@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * CellsCloudFileInfo
+ *
+ * Cells Cloud File information description.
  */
 export interface CellsCloudFileInfoInit {
   name?: string;

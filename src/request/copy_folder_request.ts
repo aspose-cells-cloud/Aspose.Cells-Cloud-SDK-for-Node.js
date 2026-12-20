@@ -5,7 +5,9 @@ import RequestOption from '../request-option.js';
  * CopyFolderRequest - PUT /v4.0/cells/storage/folder/copy/{srcPath}
  */
 export interface CopyFolderRequestOptions {
+  /** Destination storage name */
   destStorageName?: string;
+  /** Source storage name */
   srcStorageName?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

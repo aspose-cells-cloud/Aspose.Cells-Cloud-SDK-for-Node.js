@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * PaginatedSaveOptions
+ *
+ * Represents the options for pagination.
  */
 export interface PaginatedSaveOptionsInit extends SaveOptionsInit {
   defaultFont?: string;

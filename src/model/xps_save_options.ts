@@ -3,6 +3,8 @@ import PaginatedSaveOptions, { PaginatedSaveOptionsInit } from './paginated_save
 
 /**
  * XpsSaveOptions
+ *
+ * Represents the options of saving .xps file.
  */
 export interface XpsSaveOptionsInit extends PaginatedSaveOptionsInit {
   saveFormat?: string;

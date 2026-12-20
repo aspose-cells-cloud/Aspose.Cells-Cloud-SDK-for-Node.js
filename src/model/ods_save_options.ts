@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * OdsSaveOptions
+ *
+ * Represents options of saving .ods file.
  */
 export interface OdsSaveOptionsInit extends SaveOptionsInit {
   generatorType?: string;

@@ -4,6 +4,8 @@ import type RenderingFont from './rendering_font.js';
 
 /**
  * RenderingWatermark
+ *
+ * Watermark for rendering.
  */
 export interface RenderingWatermarkInit {
   rotation?: number;

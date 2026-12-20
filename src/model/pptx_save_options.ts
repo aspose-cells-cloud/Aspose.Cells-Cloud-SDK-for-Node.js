@@ -3,6 +3,8 @@ import PaginatedSaveOptions, { PaginatedSaveOptionsInit } from './paginated_save
 
 /**
  * PptxSaveOptions
+ *
+ * Represents the options of saving pptx file.
  */
 export interface PptxSaveOptionsInit extends PaginatedSaveOptionsInit {
   ignoreHiddenRows?: boolean;

@@ -5,6 +5,7 @@ import RequestOption from '../request-option.js';
  * SearchBrokenLinksInRemoteRange_LegacyPutRequest - PUT /v4.0/cells/{name}/worksheets/{worksheet}/ranges/{cellArea}/search/broken-links
  */
 export interface SearchBrokenLinksInRemoteRange_LegacyPutRequestOptions {
+  /** The folder path where the workbook is stored. */
   folder?: string;
   /** The password for opening spreadsheet file. */
   password?: string;

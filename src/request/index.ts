@@ -1,5 +1,5 @@
 // Generated from aspose.cells.cloud.specification.json - do not edit.
-// 473 request classes: one module per operation.
+// 475 request classes: one module per operation.
 
 export { default as AcceptAllRevisionsInRemoteSpreadsheetRequest } from './accept_all_revisions_in_remote_spreadsheet_request.js';
 export { default as AcceptAllRevisionsRequest } from './accept_all_revisions_request.js';
@@ -14,6 +14,7 @@ export { default as CategorizeSpreadsheetRequest } from './categorize_spreadshee
 export { default as CheckCloudServiceHealthRequest } from './check_cloud_service_health_request.js';
 export { default as CheckWorkbookFormulaErrorsRequest } from './check_workbook_formula_errors_request.js';
 export { default as CheckWrokbookExternalReferenceRequest } from './check_wrokbook_external_reference_request.js';
+export { default as CodegenSpecRequest } from './codegen_spec_request.js';
 export { default as CompressSpreadsheetRequest } from './compress_spreadsheet_request.js';
 export { default as ConvertChartToImageRequest } from './convert_chart_to_image_request.js';
 export { default as ConvertChartToPdfRequest } from './convert_chart_to_pdf_request.js';
@@ -455,6 +456,7 @@ export { default as SearchSpreadsheetAllTextItemsRequest } from './search_spread
 export { default as SearchSpreadsheetBrokenLinksRequest } from './search_spreadsheet_broken_links_request.js';
 export { default as SearchSpreadsheetContentRequest } from './search_spreadsheet_content_request.js';
 export { default as SmartMarkerTemplateRequest } from './smart_marker_template_request.js';
+export { default as SpecRequest } from './spec_request.js';
 export { default as SplitRemoteSpreadsheetRequest } from './split_remote_spreadsheet_request.js';
 export { default as SplitSpreadsheetRequest } from './split_spreadsheet_request.js';
 export { default as SplitTableRequest } from './split_table_request.js';

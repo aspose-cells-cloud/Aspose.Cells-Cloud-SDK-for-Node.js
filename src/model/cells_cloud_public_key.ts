@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * CellsCloudPublicKey
+ *
+ * Represents an RSA public key used for encryption in Cells Cloud operations.
  */
 export interface CellsCloudPublicKeyInit {
   exponent?: string;

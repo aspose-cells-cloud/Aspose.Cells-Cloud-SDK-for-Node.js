@@ -3,6 +3,8 @@ import CellsCloudResponse, { CellsCloudResponseInit } from './cells_cloud_respon
 
 /**
  * FormulaCalculateResultResponse
+ *
+ * Represents the response containing the calculated result of a formula in a specified worksheet.
  */
 export interface FormulaCalculateResultResponseInit extends CellsCloudResponseInit {
   worksheet?: string;

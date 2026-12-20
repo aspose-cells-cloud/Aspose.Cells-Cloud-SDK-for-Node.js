@@ -5,7 +5,9 @@ import RequestOption from '../request-option.js';
  * GetFilesListRequest - GET /v4.0/cells/storage/folder/{path}
  */
 export interface GetFilesListRequestOptions {
+  /** Folder path e.g. '/folder' */
   path?: string;
+  /** Storage name */
   storageName?: string;
   /** Extra query parameters appended to the request URL. */
   extraQueryParameters?: Record<string, string>;

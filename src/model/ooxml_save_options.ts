@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * OoxmlSaveOptions
+ *
+ * Represents options of saving ooxml file.
  */
 export interface OoxmlSaveOptionsInit extends SaveOptionsInit {
   exportCellName?: boolean;

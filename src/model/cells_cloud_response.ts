@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * CellsCloudResponse
+ *
+ * Represents the CellsCloud Response.
  */
 export interface CellsCloudResponseInit {
   code?: number;

@@ -3,6 +3,8 @@ import StorageFile, { StorageFileInit } from './storage_file.js';
 
 /**
  * FileVersion
+ *
+ * File Version
  */
 export interface FileVersionInit extends StorageFileInit {
   versionId?: string;

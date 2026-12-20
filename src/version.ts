@@ -31,4 +31,4 @@
 export const API_VERSION = '26.6';
 
 /** SDK release version. */
-export const SDK_VERSION = 'v26.11.0';
+export const SDK_VERSION = 'v26.12.2';

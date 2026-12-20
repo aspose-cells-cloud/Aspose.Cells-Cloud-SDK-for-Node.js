@@ -4,6 +4,8 @@ import type Color from './color.js';
 
 /**
  * RenderingFont
+ *
+ * Font for rendering.
  */
 export interface RenderingFontInit {
   name?: string;

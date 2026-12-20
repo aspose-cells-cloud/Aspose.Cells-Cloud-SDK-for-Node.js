@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * MarkdownSaveOptions
+ *
+ * Represents options of saving .md file.
  */
 export interface MarkdownSaveOptionsInit extends SaveOptionsInit {
   encoding?: string;

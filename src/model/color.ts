@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * Color
+ *
+ * Color.
  */
 export interface ColorInit {
   a?: number;

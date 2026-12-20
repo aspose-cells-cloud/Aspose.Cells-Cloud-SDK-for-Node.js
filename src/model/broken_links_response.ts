@@ -4,6 +4,8 @@ import type BrokenLink from './broken_link.js';
 
 /**
  * BrokenLinksResponse
+ *
+ * Represents the response containing a list of broken external links found in a workbook.
  */
 export interface BrokenLinksResponseInit extends CellsCloudResponseInit {
   brokenLinks?: Array<BrokenLink>;

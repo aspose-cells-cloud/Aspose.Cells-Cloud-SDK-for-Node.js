@@ -3,6 +3,8 @@ import SaveOptions, { SaveOptionsInit } from './save_options.js';
 
 /**
  * XlsSaveOptions
+ *
+ * Represents the options of saving .xls file.
  */
 export interface XlsSaveOptionsInit extends SaveOptionsInit {
   matchColor?: boolean;

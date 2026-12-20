@@ -3,6 +3,8 @@ import ModelBase from '../model-base.js';
 
 /**
  * CellArea
+ *
+ * Represent an area of cells.
  */
 export interface CellAreaInit {
   endColumn?: number;

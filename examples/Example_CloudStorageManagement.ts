@@ -10,7 +10,7 @@
  */
 import { writeFileSync } from 'node:fs';
 
-import { DeleteFileRequest, GetFilesListRequest } from 'aspose-cells-cloud';
+import { DeleteFileRequest, GetFilesListRequest } from 'asposecellscloud';
 
 import { clientFromEnv, dataPath, ensureFolder, outputPath, run } from './_common.js';
 

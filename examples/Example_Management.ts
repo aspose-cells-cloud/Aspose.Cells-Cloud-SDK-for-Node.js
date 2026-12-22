@@ -9,7 +9,7 @@
  * Run from this directory:
  *   node Example_Management.js
  */
-import { editor, FilePathSink, FilePathSource } from 'aspose-cells-cloud';
+import { editor, FilePathSink, FilePathSource } from 'asposecellscloud';
 
 import { clientFromEnv, outputPath, run } from './_common.js';
 

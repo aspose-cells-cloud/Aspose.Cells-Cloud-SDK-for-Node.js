@@ -26,14 +26,14 @@
 /**
  * Public entry point for the Aspose.Cells Cloud SDK for Node.js.
  *
- *   import { CellsCloudClient, Configuration, SDKError } from 'aspose-cells-cloud';
- *   import { Font, ExportWorksheetAsFormatRequest } from 'aspose-cells-cloud';
+ *   import { CellsCloudClient, Configuration, SDKError } from 'asposecellscloud';
+ *   import { Font, ExportWorksheetAsFormatRequest } from 'asposecellscloud';
  *
  * Every generated model (src/model/) and request class (src/request/) is
  * re-exported here; they can also be imported by deep path:
  *
- *   import ExportWorksheetAsFormatRequest from 'aspose-cells-cloud/src/request/export_worksheet_as_format_request.js';
- *   import Font from 'aspose-cells-cloud/src/model/font.js';
+ *   import ExportWorksheetAsFormatRequest from 'asposecellscloud/request/export_worksheet_as_format_request';
+ *   import Font from 'asposecellscloud/model/font';
  */
 
 export { default as CellsCloudClient } from './cells-cloud-client.js';

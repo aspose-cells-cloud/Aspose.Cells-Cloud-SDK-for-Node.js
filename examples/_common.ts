@@ -14,7 +14,7 @@ import { mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { CellsCloudClient, CreateFolderRequest } from 'aspose-cells-cloud';
+import { CellsCloudClient, CreateFolderRequest } from 'asposecellscloud';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 

@@ -17,7 +17,7 @@ import {
   FilePathSink,
   FilePathSource,
   PostWorkbooksMergeRequest,
-} from 'aspose-cells-cloud';
+} from 'asposecellscloud';
 
 import { clientFromEnv, dataPath, ensureFolder, outputPath, run } from './_common.js';
 

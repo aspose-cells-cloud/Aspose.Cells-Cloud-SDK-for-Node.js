@@ -10,7 +10,7 @@
  * Run from this directory:
  *   node Example_SplitExcelFiles.js
  */
-import { dataprocessing, FilePathSink, FilePathSource, WorkbookRef } from 'aspose-cells-cloud';
+import { dataprocessing, FilePathSink, FilePathSource, WorkbookRef } from 'asposecellscloud';
 
 import { clientFromEnv, dataPath, ensureFolder, outputPath, run } from './_common.js';
 

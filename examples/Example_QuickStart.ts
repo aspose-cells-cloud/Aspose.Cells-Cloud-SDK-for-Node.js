@@ -8,7 +8,7 @@
  * Run from this directory:
  *   node Example_QuickStart.js
  */
-import { converter, FilePathSink, FilePathSource } from 'aspose-cells-cloud';
+import { converter, FilePathSink, FilePathSource } from 'asposecellscloud';
 
 import { clientFromEnv, dataPath, outputPath, run } from './_common.js';
 

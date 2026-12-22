@@ -9,7 +9,7 @@
  * Run from this directory:
  *   node Example_BatchProcessing.js
  */
-import { GetWorksheetsRequest } from 'aspose-cells-cloud';
+import { GetWorksheetsRequest } from 'asposecellscloud';
 
 import { clientFromEnv, dataPath, ensureFolder, run } from './_common.js';
 

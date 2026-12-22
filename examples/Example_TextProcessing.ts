@@ -15,7 +15,7 @@ import {
   FilePathSource,
   searcher,
   WorkbookRef,
-} from 'aspose-cells-cloud';
+} from 'asposecellscloud';
 
 import { clientFromEnv, dataPath, ensureFolder, outputPath, run } from './_common.js';
 

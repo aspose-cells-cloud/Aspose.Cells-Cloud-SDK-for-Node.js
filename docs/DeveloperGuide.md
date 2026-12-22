@@ -17,7 +17,7 @@ This Developer Guide serves as the complete technical reference for the Aspose.C
 | [MathCalculate](api/math-calculate.md) |  |
 | [CalculationFormula](api/calculation-formula.md) | Calculates a formula expression and returns the result. |
 | [PostAccessToken](api/post-access-token.md) | Get Access Token Result: The Cells Cloud Get Token API acts as a proxy service,forwarding user requests to the Aspose Cloud authentication server and returning the resulting access token to the client. |
-| [GetAsposeCellsCloudStatus](api/get-aspose-cells-cloud-status.md) | Check the Health Status of Aspose.Cells Cloud Service. |
+| [GetAsposeCellsCloudStatus](api/get-asposecellscloud-status.md) | Check the Health Status of Aspose.Cells Cloud Service. |
 | [CheckCloudServiceHealth](api/check-cloud-service-health.md) | Check the Health Status of Aspose.Cells Cloud Service. |
 | [ExportSpreadsheetAsFormat](api/export-spreadsheet-as-format.md) | Converts a spreadsheet in cloud storage to the specified format. |
 | [ExportWorksheetAsFormat](api/export-worksheet-as-format.md) | Converts a worksheet of spreadsheet in cloud storage to the specified format. |

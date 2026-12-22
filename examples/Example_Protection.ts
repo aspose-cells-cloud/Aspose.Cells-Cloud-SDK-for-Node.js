@@ -13,7 +13,7 @@ import {
   PostProtectWorkbookRequest,
   ProtectWorkbookRequest,
   Protection,
-} from 'aspose-cells-cloud';
+} from 'asposecellscloud';
 
 import { clientFromEnv, dataPath, ensureFolder, run } from './_common.js';
 

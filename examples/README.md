@@ -79,6 +79,6 @@ use the `NodeSDKExamples` folder in your Cells Cloud storage.
 - In the v4.0 API, a local split returns a zip archive; a local merge merges the
   worksheets of a single workbook. Use the remote variants to merge separate
   cloud files or split into a cloud folder.
-- Every example imports the SDK by its package name (`aspose-cells-cloud`);
+- Every example imports the SDK by its package name (`asposecellscloud`);
   Node resolves it through the SDK's own `exports` map when run from a
   checkout.

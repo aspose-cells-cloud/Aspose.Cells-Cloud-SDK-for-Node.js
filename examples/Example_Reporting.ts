@@ -12,7 +12,7 @@
  */
 import { writeFileSync } from 'node:fs';
 
-import { FilePathSource, reporting } from 'aspose-cells-cloud';
+import { FilePathSource, reporting } from 'asposecellscloud';
 
 import { clientFromEnv, dataPath, outputPath, run } from './_common.js';
 

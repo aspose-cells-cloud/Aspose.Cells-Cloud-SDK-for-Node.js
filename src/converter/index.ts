@@ -28,7 +28,7 @@
  *
  * Example:
  *
- *   import { CellsCloudClient, converter, BytesSink, BytesSource } from 'aspose-cells-cloud';
+ *   import { CellsCloudClient, converter, BytesSink, BytesSource } from 'asposecellscloud';
  *
  *   const client = new CellsCloudClient(clientId, clientSecret);
  *   const sink = new BytesSink();

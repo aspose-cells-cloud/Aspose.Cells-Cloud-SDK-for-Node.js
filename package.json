@@ -1,6 +1,6 @@
 {
   "name": "asposecellscloud",
-  "version": "26.12.2",
+  "version": "26.12.3",
   "description": "Aspose.Cells Cloud SDK for Node.js and TypeScript - zero runtime dependencies, built on global fetch",
   "type": "module",
   "main": "./dist/index.js",
